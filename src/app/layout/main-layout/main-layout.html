@@ -1,0 +1,18 @@
+<div class="container">
+  <aside class="sidebar">
+    <h2 class="logo">Banco</h2>
+
+    <nav>
+      <ul>
+        <li><a routerLink="/clientes" routerLinkActive="active">Clientes</a></li>
+        <li><a routerLink="/cuentas" routerLinkActive="active">Cuentas</a></li>
+        <li><a routerLink="/movimientos" routerLinkActive="active">Movimientos</a></li>
+        <li><a routerLink="/reportes" routerLinkActive="active">Reportes</a></li>
+      </ul>
+    </nav>
+  </aside>
+
+  <main class="content">
+    <router-outlet></router-outlet>
+  </main>
+</div>
